@@ -1,13 +1,13 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "systems": {
     "aarch64-linux": {
-      "url": "https://packages.splitsecure.com/linux/tar/0.2.1/splitsecure-headless-0.2.1-linux-arm64.tar.gz",
-      "hash": "sha256-7bej5QaFMn/fIy2BTZXup/B6jiKDgvQZ8+BC51I8Vms="
+      "url": "https://packages.splitsecure.com/linux/tar/0.3.0/splitsecure-headless-0.3.0-linux-arm64.tar.gz",
+      "hash": "sha256-kmFb+AKd35zt7eLHS3Ocs3qkkTnnKbIBQxBUqXffu2I="
     },
     "x86_64-linux": {
-      "url": "https://packages.splitsecure.com/linux/tar/0.2.1/splitsecure-headless-0.2.1-linux-amd64.tar.gz",
-      "hash": "sha256-A02jBBuoxt6kMmbg8vpybvFdX6EVAm3G8NZiF5h6wsM="
+      "url": "https://packages.splitsecure.com/linux/tar/0.3.0/splitsecure-headless-0.3.0-linux-amd64.tar.gz",
+      "hash": "sha256-X3p0GuV8cnrS9heJtjUVrHim7DNqBQDZjvW5ujFvCnw="
     }
   }
 }
